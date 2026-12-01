@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upgrader · Claves premium de música, al instante</title>
+  <meta name="description" content="Plantilla de demostración para un servicio de claves premium de música: activación en minutos, soporte 24/7 y reemplazos gratuitos. Hecha con HTML, CSS y JavaScript, sin dependencias.">
+  <meta name="theme-color" content="#08090a">
+  <meta property="og:title" content="Upgrader · Claves premium de música">
+  <meta property="og:description" content="Activación en minutos, soporte 24/7 y reemplazos gratuitos. Landing page de demostración.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231ed760'/%3E%3Cpath d='M19 7v11.2a3.4 3.4 0 1 1-1.8-3V10l-5 1.2v9.6a3.4 3.4 0 1 1-1.8-3V9.6L19 7Z' fill='%2304160b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15 4v13.2a3.6 3.6 0 1 1-1.9-3.2V8.3L8 9.5v9.7a3.6 3.6 0 1 1-1.9-3.2V7.4L15 4Z"/></svg>
+        </span>
+        <span>Upgrader</span>
+        <span class="tag-demo">demo</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#features">Ventajas</a>
+        <a href="#pricing">Precios</a>
+        <a href="#how">Cómo funciona</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Canjear</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#pricing">Empezar</a>
+        <button class="nav-toggle" id="navToggle" type="button"
+                aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú de navegación">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Entrega instantánea · Sin anuncios</p>
+
+          <h1>Tu música sin anuncios, en cuestión de <span class="grad">minutos</span></h1>
+
+          <p class="lead">
+            Compra tu clave, actívala y escucha en calidad alta desde el primer minuto.
+            Sin suscripciones eternas, sin anuncios y con reemplazos gratuitos si algo falla.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#pricing">Ver precios</a>
+            <a class="btn btn-ghost" href="#how">Cómo funciona</a>
+          </div>
+
+          <dl class="stats">
+            <div>
+              <dt>Activación</dt>
+              <dd>5–10 min</dd>
+            </div>
+            <div>
+              <dt>Soporte</dt>
+              <dd>24/7</dd>
+            </div>
+            <div>
+              <dt>Reemplazos</dt>
+              <dd>Gratis</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Mockup decorativo del reproductor -->
+        <div class="hero-visual">
+          <div class="player-card" aria-hidden="true">
+            <div class="player-top">
+              <span class="player-dots"><i></i><i></i><i></i></span>
+              <span class="player-label">Reproduciendo</span>
+            </div>
+
+            <div class="album">
+              <span class="album-ring"></span>
+            </div>
+
+            <div class="track">
+              <strong>Midnight City</strong>
+              <span>M83</span>
+            </div>
+
+            <div class="wave">
+              <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i>
+              <i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i>
+              <i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i>
+              <i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i>
+            </div>
+
+            <div class="progress">
+              <span class="progress-fill"></span>
+              <div class="progress-time"><span>1:24</span><span>4:03</span></div>
+            </div>
+
+            <div class="controls">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+              <span class="play-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
+            </div>
+
+            <div class="badge-active">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 6 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg>
+              Premium activo
+            </div>
+          </div>
+
+          <div class="float-chip" aria-hidden="true">
+            <span class="check">✓</span> Activación completada
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENTAJAS -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">Ventajas</p>
+          <h2>Todo lo que esperas, sin letra pequeña</h2>
+          <p>Un servicio pensado para que empieces a escuchar en minutos y no tengas que preocuparte por nada más.</p>
+        </header>
+
+        <div class="grid">
+          <article class="card reveal" style="--delay:.05s">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg>
+            </span>
+            <h3>Activación inmediata</h3>
+            <p>Recibes la clave al terminar la compra y la activas en menos de cinco minutos.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.1s">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.6c0 4.3-2.9 8-7 9.4-4.1-1.4-7-5.1-7-9.4V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3>Pago protegido</h3>
+            <p>Pasarela cifrada y datos de tarjeta que nunca pasan por nuestros servidores.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.15s">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.4 8.4 0 0 1-11.7 7.5L4 21l1.6-5.1A8.4 8.4 0 1 1 21 12Z"/></svg>
+            </span>
+            <h3>Soporte 24/7</h3>
+            <p>Personas reales respondiendo en menos de una hora, cualquier día del año.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.2s">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.4-6.3L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.4 6.3L3 16"/><path d="M3 21v-5h5"/></svg>
+            </span>
+            <h3>Reemplazos gratis</h3>
+            <p>Si una clave deja de funcionar, te enviamos otra sin coste y sin preguntas.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.25s">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg>
+            </span>
+            <h3>Cero anuncios</h3>
+            <p>Escucha tus listas sin cortes publicitarios, en el móvil, el ordenador o la tele.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.3s">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.2a1 1 0 0 1 1 1v4.2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V14Z"/><path d="M20 14h-2.2a1 1 0 0 0-1 1v4.2a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1V14Z"/></svg>
+            </span>
+            <h3>Audio de alta calidad</h3>
+            <p>Hasta 320 kbps y descargas para seguir escuchando aunque te quedes sin datos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRECIOS -->
+    <section class="section section-tint" id="pricing">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">Precios</p>
+          <h2>Packs claros, sin sorpresas</h2>
+          <p>Paga una vez y elige cuántas claves necesitas. Cuantas más compras, menos pagas por clave.</p>
+        </header>
+
+        <div class="plans">
+          <article class="plan reveal" style="--delay:.05s">
+            <div class="plan-head">
+              <h3>1 clave</h3>
+              <p>Para probar el servicio con tu cuenta.</p>
+            </div>
+            <p class="price"><span class="amount">20,00 €</span></p>
+            <ul>
+              <li>1 clave de activación</li>
+              <li>Entrega inmediata</li>
+              <li>Reemplazos de por vida</li>
+              <li>Soporte 24/7</li>
+            </ul>
+            <button class="btn btn-ghost" type="button" data-plan="1" data-plan-label="1 clave — 20,00 €">Elegir 1 clave</button>
+          </article>
+
+          <article class="plan reveal" style="--delay:.1s">
+            <div class="plan-head">
+              <h3>5 claves</h3>
+              <p>Ideal para ti y para tu grupo.</p>
+            </div>
+            <p class="price">
+              <span class="amount">85,00 €</span>
+              <s>100,00 €</s>
+              <span class="save">−15 %</span>
+            </p>
+            <ul>
+              <li>5 claves de activación</li>
+              <li>Entrega inmediata</li>
+              <li>Reemplazos de por vida</li>
+              <li>Soporte prioritario 24/7</li>
+            </ul>
+            <button class="btn btn-ghost" type="button" data-plan="5" data-plan-label="5 claves — 85,00 €">Elegir 5 claves</button>
+          </article>
+
+          <article class="plan featured reveal" style="--delay:.15s">
+            <span class="plan-glow" aria-hidden="true"></span>
+            <span class="plan-badge">Más popular</span>
+            <div class="plan-head">
+              <h3>10 claves</h3>
+              <p>El mejor precio por clave.</p>
+            </div>
+            <p class="price">
+              <span class="amount">150,00 €</span>
+              <s>200,00 €</s>
+              <span class="save">−25 %</span>
+            </p>
+            <ul>
+              <li>10 claves de activación</li>
+              <li>Entrega inmediata</li>
+              <li>Reemplazos de por vida</li>
+              <li>Soporte prioritario 24/7</li>
+            </ul>
+            <button class="btn btn-primary" type="button" data-plan="10" data-plan-label="10 claves — 150,00 €">Elegir 10 claves</button>
+          </article>
+        </div>
+
+        <p class="plans-note reveal">Precio final con impuestos incluidos · Pago único, sin renovación automática</p>
+      </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">Cómo funciona</p>
+          <h2>Tres pasos y a escuchar</h2>
+          <p>Sin formularios eternos, sin verificaciones raras y sin esperas.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal" style="--delay:.05s">
+            <span class="num">1</span>
+            <h3>Elige tu pack</h3>
+            <p>Selecciona cuántas claves necesitas y paga con tarjeta o PayPal.</p>
+          </li>
+          <li class="step reveal" style="--delay:.15s">
+            <span class="num">2</span>
+            <h3>Recibe tu clave</h3>
+            <p>Te llega al correo al instante, en formato <code>XXXX-XXXX-XXXX</code>.</p>
+          </li>
+          <li class="step reveal" style="--delay:.25s">
+            <span class="num">3</span>
+            <h3>Canjéala y listo</h3>
+            <p>Introduce la clave en la app y empieza a disfrutar de Premium.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-tint" id="faq">
+      <div class="wrap wrap-narrow">
+        <header class="sec-head reveal">
+          <p class="kicker">Dudas</p>
+          <h2>Preguntas frecuentes</h2>
+        </header>
+
+        <div class="faq reveal">
+          <details>
+            <summary>¿Cuánto tarda la entrega?</summary>
+            <p>La clave se genera automáticamente al confirmar el pago, así que la recibes en segundos. En el caso de la demo de esta página no se envía nada.</p>
+          </details>
+          <details>
+            <summary>¿Necesitáis mi contraseña de la cuenta?</summary>
+            <p>No. Nunca pedimos contraseñas ni acceso a tu cuenta. Con la clave de activación es suficiente y puedes canjearla tú mismo.</p>
+          </details>
+          <details>
+            <summary>¿Qué pasa si mi clave deja de funcionar?</summary>
+            <p>Escribes a soporte con tu número de pedido y te enviamos una nueva el mismo día, sin coste adicional.</p>
+          </details>
+          <details>
+            <summary>¿Puedo pedir factura?</summary>
+            <p>Sí. Indica tus datos fiscales en el momento de la compra y la recibirás en PDF junto con la clave.</p>
+          </details>
+          <details>
+            <summary>¿Esta web es un servicio real?</summary>
+            <p>No: es una plantilla de demostración creada con HTML, CSS y JavaScript para practicar maquetación y accesibilidad. No está afiliada a Spotify AB ni vende claves reales.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULARIO DEMO -->
+    <section class="section" id="contact">
+      <div class="wrap wrap-narrow">
+        <header class="sec-head reveal">
+          <p class="kicker">Canje</p>
+          <h2>Prueba el formulario</h2>
+          <p>Simulación de canje de clave. No se envía ningún dato a ningún servidor.</p>
+        </header>
+
+        <form class="form reveal" id="redeemForm" novalidate>
+          <div class="field">
+            <label for="key">Clave de activación</label>
+            <input id="key" name="key" type="text" inputmode="text" autocomplete="off"
+                   spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="20" aria-describedby="keyHint">
+            <p class="hint" id="keyHint">12 caracteres alfanuméricos en tres bloques.</p>
+          </div>
+
+          <div class="field">
+            <label for="plan">Pack</label>
+            <select id="plan" name="plan">
+              <option value="">Selecciona un pack…</option>
+              <option value="1">1 clave — 20,00 €</option>
+              <option value="5">5 claves — 85,00 €</option>
+              <option value="10">10 claves — 150,00 €</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">Canjear clave (demo)</button>
+
+          <p class="msg" id="formMsg" role="status" aria-live="polite"></p>
+          <p class="note">Demo 100 % en el navegador · No pedimos contraseñas ni datos de pago.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot-inner">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15 4v13.2a3.6 3.6 0 1 1-1.9-3.2V8.3L8 9.5v9.7a3.6 3.6 0 1 1-1.9-3.2V7.4L15 4Z"/></svg>
+          </span>
+          <span>Upgrader</span>
+        </a>
+        <p>Claves premium de música, explicadas sin rodeos.</p>
+      </div>
+
+      <nav class="foot-links" aria-label="Enlaces del pie">
+        <a href="#features">Ventajas</a>
+        <a href="#pricing">Precios</a>
+        <a href="#how">Cómo funciona</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Canjear</a>
+      </nav>
+    </div>
+
+    <div class="wrap foot-bottom">
+      <p>© <span id="yr">2026</span> Upgrader. Todos los derechos reservados.</p>
+
+      <div class="pay-logos" aria-label="Métodos de pago aceptados">
+        <span class="pay">VISA</span>
+        <span class="pay">Mastercard</span>
+        <span class="pay">PayPal</span>
+      </div>
+    </div>
+
+    <p class="disclaimer wrap">
+      Plantilla de demostración con fines educativos. No está afiliada a Spotify AB ni vende claves reales.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
